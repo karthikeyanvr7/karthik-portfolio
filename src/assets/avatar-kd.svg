@@ -1,0 +1,121 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Neon Gradients -->
+    <linearGradient id="neonCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ffff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00bfff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0080ff;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="neonMagenta" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff00ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ff1493;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff0080;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="neonBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0099ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0066ff;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="neonPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff00cc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff0066;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Glow Filters -->
+    <filter id="neonGlow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <filter id="strongGlow">
+      <feGaussianBlur stdDeviation="5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <filter id="bgGlow">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background Circle with KD -->
+  <circle cx="200" cy="200" r="190" fill="url(#neonBlue)" opacity="0.3"/>
+  
+  <!-- KD Text Background (Large, behind portrait) -->
+  <text x="200" y="200" font-family="Arial Black, sans-serif" font-size="180" font-weight="900" 
+        fill="url(#neonCyan)" text-anchor="middle" dominant-baseline="central" 
+        filter="url(#bgGlow)" opacity="0.4" letter-spacing="-10">
+    KD
+  </text>
+  
+  <!-- Portrait Outline - Face Shape -->
+  <ellipse cx="200" cy="180" rx="90" ry="110" fill="none" stroke="url(#neonCyan)" 
+           stroke-width="3" filter="url(#neonGlow)" opacity="0.9"/>
+  
+  <!-- Hair - Wavy, swept up -->
+  <path d="M 120 100 Q 150 70, 180 85 Q 200 75, 220 85 Q 250 70, 280 100 Q 270 90, 250 95 Q 230 85, 200 95 Q 170 85, 150 95 Q 130 90, 120 100" 
+        fill="none" stroke="url(#neonMagenta)" stroke-width="4" 
+        filter="url(#neonGlow)" opacity="0.9"/>
+  
+  <!-- Eyes - Large, expressive -->
+  <ellipse cx="175" cy="160" rx="12" ry="18" fill="url(#neonCyan)" filter="url(#strongGlow)" opacity="0.9"/>
+  <ellipse cx="225" cy="160" rx="12" ry="18" fill="url(#neonCyan)" filter="url(#strongGlow)" opacity="0.9"/>
+  
+  <!-- Eye pupils -->
+  <circle cx="175" cy="160" r="6" fill="#000" opacity="0.8"/>
+  <circle cx="225" cy="160" r="6" fill="#000" opacity="0.8"/>
+  
+  <!-- Eyebrows -->
+  <path d="M 160 140 Q 175 135, 190 140" fill="none" stroke="url(#neonMagenta)" 
+        stroke-width="3" filter="url(#neonGlow)" opacity="0.9"/>
+  <path d="M 210 140 Q 225 135, 240 140" fill="none" stroke="url(#neonMagenta)" 
+        stroke-width="3" filter="url(#neonGlow)" opacity="0.9"/>
+  
+  <!-- Nose -->
+  <ellipse cx="200" cy="185" rx="4" ry="6" fill="url(#neonPink)" filter="url(#neonGlow)" opacity="0.8"/>
+  
+  <!-- Smile - Wide, open-mouthed -->
+  <path d="M 170 210 Q 200 230, 230 210" fill="none" stroke="url(#neonCyan)" 
+        stroke-width="4" filter="url(#neonGlow)" opacity="0.9"/>
+  
+  <!-- Teeth -->
+  <rect x="185" y="210" width="8" height="12" rx="2" fill="url(#neonCyan)" filter="url(#neonGlow)" opacity="0.9"/>
+  <rect x="195" y="210" width="8" height="12" rx="2" fill="url(#neonCyan)" filter="url(#neonGlow)" opacity="0.9"/>
+  <rect x="205" y="210" width="8" height="12" rx="2" fill="url(#neonCyan)" filter="url(#neonGlow)" opacity="0.9"/>
+  
+  <!-- Beard/Stubble -->
+  <circle cx="180" cy="240" r="3" fill="url(#neonMagenta)" filter="url(#neonGlow)" opacity="0.7"/>
+  <circle cx="195" cy="245" r="3" fill="url(#neonMagenta)" filter="url(#neonGlow)" opacity="0.7"/>
+  <circle cx="210" cy="245" r="3" fill="url(#neonMagenta)" filter="url(#neonGlow)" opacity="0.7"/>
+  <circle cx="220" cy="240" r="3" fill="url(#neonMagenta)" filter="url(#neonGlow)" opacity="0.7"/>
+  
+  <!-- Shirt Collar -->
+  <path d="M 150 260 L 180 280 L 200 270 L 220 280 L 250 260" fill="none" 
+        stroke="url(#neonBlue)" stroke-width="3" filter="url(#neonGlow)" opacity="0.8"/>
+  
+  <!-- Decorative Neon Rings -->
+  <circle cx="200" cy="200" r="195" fill="none" stroke="url(#neonCyan)" 
+          stroke-width="2" filter="url(#neonGlow)" opacity="0.5">
+    <animate attributeName="opacity" values="0.5;0.8;0.5" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  
+  <circle cx="200" cy="200" r="185" fill="none" stroke="url(#neonMagenta)" 
+          stroke-width="1.5" filter="url(#neonGlow)" opacity="0.4">
+    <animate attributeName="opacity" values="0.4;0.7;0.4" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  
+</svg>
